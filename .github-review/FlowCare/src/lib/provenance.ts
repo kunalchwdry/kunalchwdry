@@ -235,3 +235,5 @@ export function medianFactAgeDays(
 ): number | null {
   return summariseFreshness(items, now).medianAgeDays;
 }
+
+// chore: touch 2027-01-03
