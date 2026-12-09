@@ -127,3 +127,5 @@ describe('every transition leaves an audit trail', () => {
     expect(JSON.stringify(notes)).not.toMatch(/emailed|SMS|text message/i);
   });
 });
+
+// chore: touch 2026-12-09
