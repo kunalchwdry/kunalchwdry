@@ -129,3 +129,5 @@ describe('every transition leaves an audit trail', () => {
 });
 
 // chore: touch 2026-12-09
+
+// chore: touch 2026-12-13
