@@ -67,3 +67,5 @@ python extra-animation-source.py --refresh-snake
 Reads public calendar, updates `assets/contribution-calendar.json` and `assets/contribution-snake.svg`. Upload changed files after. Use `--as-of YYYY-MM-DD` for specific date. Fails rather than inventing data if calendar cannot be read.
 
 Nothing has been published to your GitHub account automatically.
+
+<!-- chore: touch 2026-12-16 -->
