@@ -309,3 +309,5 @@ if __name__=='__main__':
     save('flowcare-provenance.gif',lambda t:pipeline(t,'FLOWCARE / PROVENANCE',['SOURCE','VERIFY','FRESHNESS'],['source','check','clock'],[BLUE,GREEN,PURPLE],'ILLUSTRATIVE FLOW  |  SOURCES + VERIFICATION + FRESHNESS'))
     save('system-pipeline.gif',lambda t:pipeline(t,'ENGINEERING / SYSTEM BOUNDARIES',['VALIDATE','STORE','INFER','RESPOND'],['check','store','infer','respond'],[BLUE,GREEN,PURPLE,CYAN],'ILLUSTRATIVE ARCHITECTURE  |  NOT LIVE SYSTEM TELEMETRY'))
     save('neon-divider.gif',divider)
+
+# chore: touch 2026-12-23
