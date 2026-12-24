@@ -182,3 +182,5 @@ if __name__=='__main__':
     a.save('game-memory-preview.gif',memory_preview)
     a.save('game-quest-preview.gif',quest_preview)
     a.save('game-hacker-preview.gif',hacker_preview)
+
+# chore: touch 2026-12-24
