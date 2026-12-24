@@ -830,3 +830,4 @@ booking, the full-repository public facility reads, and the live slot booking
 RPC. Not exercised here: authenticated HTTP Care Access with a service-role
 key (the configured key is absent), Google Places, or an AI provider key.
 Those are explicit deployment checks rather than evidence to invent.
+<!-- touch update 3 -->
