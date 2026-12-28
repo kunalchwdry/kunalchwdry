@@ -117,3 +117,5 @@ My GitHub profile README: selected projects, tools and learning focus in backend
 - Keep InnerLoop explicitly separate from Questbound and its full AI reasoning layer marked as planned.
 - Add a public TRAXIS link only when you have a working, shareable URL.
 - Keep hardware concepts and health-information prototypes labeled accurately.
+
+<!-- chore: touch 2026-12-28 -->
