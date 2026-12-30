@@ -133,3 +133,5 @@ describe('the owning hospital still works', () => {
     expect(events.at(-1)?.actorSide).toBe('hospital');
   });
 });
+
+// chore: touch 2026-12-30
